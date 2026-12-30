@@ -14,7 +14,7 @@ const findTask = (taskArray, taskId) => {
 }
 
 console.log('Task is:', findTask(tasks, 1));
-// console.log('Task is:', findTask(tasks, 2));
-// console.log('Task is:', findTask(tasks, 3));
-// console.log('Task is:', findTask(tasks, 4));
+console.log('Task is:', findTask(tasks, 2));
+console.log('Task is:', findTask(tasks, 3));
+console.log('Task is:', findTask(tasks, 4));
 console.log('Task is:', findTask(tasks, 6));
