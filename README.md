@@ -54,6 +54,11 @@ JS-Coding-Challenge/
 2. Run any solution:
  
    ```bash
+   node <file-name>.js
+   ```
+   e.g. (For first file)
+
+   ```bash
    node 01-pending-titles.js
    ```
  
